@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 12,
-  "updated_at": "2026-11-28T18:38:08Z",
+  "updated_at": "2026-11-28T20:27:00Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -2721,7 +2721,7 @@
       "kickoff_utc": "2026-11-28T17:30:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "ipswich",
         "name": "Ipswich",
@@ -2735,7 +2735,7 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/aston-villa.png"
       },
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 2
       }
     },

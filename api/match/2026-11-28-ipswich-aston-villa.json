@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-11-28T17:30:00Z",
     "matchday": 12,
     "venue": null,
-    "status": "live",
+    "status": "finished",
     "home": {
       "slug": "ipswich",
       "name": "Ipswich",
@@ -19,7 +19,7 @@
       "crest": "https://prashan7h.github.io/football/assets/crests/aston-villa.png"
     },
     "score": {
-      "home": 1,
+      "home": 2,
       "away": 2
     }
   },
