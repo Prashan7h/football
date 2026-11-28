@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-11-28T15:00:00Z",
     "matchday": 12,
     "venue": null,
-    "status": "scheduled",
+    "status": "finished",
     "home": {
       "slug": "leeds",
       "name": "Leeds",
@@ -18,7 +18,10 @@
       "primary": "#5A6470",
       "crest": "https://prashan7h.github.io/football/assets/crests/coventry-city.png"
     },
-    "score": null
+    "score": {
+      "home": 3,
+      "away": 0
+    }
   },
   "preview": null,
   "review": null
