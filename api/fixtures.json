@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 12,
-  "updated_at": "2026-11-29T17:27:23Z",
+  "updated_at": "2026-11-29T18:58:35Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -2865,7 +2865,7 @@
       "kickoff_utc": "2026-11-29T16:30:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "arsenal",
         "name": "Arsenal",
@@ -2879,8 +2879,8 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-city.png"
       },
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 2,
+        "away": 2
       }
     },
     {
