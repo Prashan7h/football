@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-11-28T15:00:00Z",
     "matchday": 12,
     "venue": null,
-    "status": "finished",
+    "status": "scheduled",
     "home": {
       "slug": "manchester-united",
       "name": "Manchester United",
@@ -18,10 +18,7 @@
       "primary": "#E30613",
       "crest": "https://prashan7h.github.io/football/assets/crests/brentford.png"
     },
-    "score": {
-      "home": 0,
-      "away": 4
-    }
+    "score": null
   },
   "preview": null,
   "review": null

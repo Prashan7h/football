@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 12,
-  "updated_at": "2026-11-28T20:27:00Z",
+  "updated_at": "2026-11-29T00:01:24Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -2673,7 +2673,7 @@
       "kickoff_utc": "2026-11-28T15:00:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "finished",
+      "status": "scheduled",
       "home": {
         "slug": "leeds",
         "name": "Leeds",
@@ -2686,10 +2686,7 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/coventry-city.png"
       },
-      "score": {
-        "home": 3,
-        "away": 0
-      }
+      "score": null
     },
     {
       "id": "2026-11-28-manchester-united-brentford",
@@ -2697,7 +2694,7 @@
       "kickoff_utc": "2026-11-28T15:00:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "finished",
+      "status": "scheduled",
       "home": {
         "slug": "manchester-united",
         "name": "Manchester United",
@@ -2710,10 +2707,7 @@
         "primary": "#E30613",
         "crest": "https://prashan7h.github.io/football/assets/crests/brentford.png"
       },
-      "score": {
-        "home": 0,
-        "away": 4
-      }
+      "score": null
     },
     {
       "id": "2026-11-28-ipswich-aston-villa",
@@ -2721,7 +2715,7 @@
       "kickoff_utc": "2026-11-28T17:30:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "finished",
+      "status": "scheduled",
       "home": {
         "slug": "ipswich",
         "name": "Ipswich",
@@ -2734,10 +2728,7 @@
         "primary": "#670E36",
         "crest": "https://prashan7h.github.io/football/assets/crests/aston-villa.png"
       },
-      "score": {
-        "home": 2,
-        "away": 2
-      }
+      "score": null
     },
     {
       "id": "2026-11-29-everton-liverpool",
