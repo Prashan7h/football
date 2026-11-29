@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 12,
-  "updated_at": "2026-11-29T15:02:12Z",
+  "updated_at": "2026-11-29T17:27:23Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -2769,7 +2769,7 @@
       "kickoff_utc": "2026-11-29T14:05:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "fulham",
         "name": "Fulham",
@@ -2784,7 +2784,7 @@
       },
       "score": {
         "home": 1,
-        "away": 1
+        "away": 2
       }
     },
     {
@@ -2793,7 +2793,7 @@
       "kickoff_utc": "2026-11-29T14:05:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "brighton",
         "name": "Brighton",
@@ -2817,7 +2817,7 @@
       "kickoff_utc": "2026-11-29T14:05:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "sunderland",
         "name": "Sunderland",
@@ -2832,7 +2832,7 @@
       },
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       }
     },
     {
@@ -2841,7 +2841,7 @@
       "kickoff_utc": "2026-11-29T14:05:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "crystal-palace",
         "name": "Crystal Palace",
@@ -2855,8 +2855,8 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/hull-city.png"
       },
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 2,
+        "away": 3
       }
     },
     {
@@ -2865,7 +2865,7 @@
       "kickoff_utc": "2026-11-29T16:30:00Z",
       "matchday": 12,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "arsenal",
         "name": "Arsenal",
@@ -2878,7 +2878,10 @@
         "primary": "#6CABDD",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-city.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-01-coventry-city-ipswich",
