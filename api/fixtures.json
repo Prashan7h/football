@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 13,
-  "updated_at": "2026-11-30T15:52:06Z",
+  "updated_at": "2026-12-02T01:11:06Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -2889,7 +2889,7 @@
       "kickoff_utc": "2026-12-01T20:00:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "coventry-city",
         "name": "Unknown",
@@ -2902,7 +2902,10 @@
         "primary": "#3764A8",
         "crest": "https://prashan7h.github.io/football/assets/crests/ipswich.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-02-liverpool-sunderland",
