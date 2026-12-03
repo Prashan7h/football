@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-02T20:15:00Z",
     "matchday": 13,
     "venue": null,
-    "status": "scheduled",
+    "status": "finished",
     "home": {
       "slug": "newcastle",
       "name": "Newcastle",
@@ -18,7 +18,10 @@
       "primary": "#DA291C",
       "crest": "https://prashan7h.github.io/football/assets/crests/manchester-united.png"
     },
-    "score": null
+    "score": {
+      "home": 2,
+      "away": 1
+    }
   },
   "preview": null,
   "review": null

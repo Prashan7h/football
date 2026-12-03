@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 13,
-  "updated_at": "2026-12-02T01:11:06Z",
+  "updated_at": "2026-12-03T02:45:00Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -2913,7 +2913,7 @@
       "kickoff_utc": "2026-12-02T19:30:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "liverpool",
         "name": "Liverpool",
@@ -2926,7 +2926,10 @@
         "primary": "#EB172B",
         "crest": "https://prashan7h.github.io/football/assets/crests/sunderland.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-02-hull-city-nottingham-forest",
@@ -2934,7 +2937,7 @@
       "kickoff_utc": "2026-12-02T19:30:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "hull-city",
         "name": "Unknown",
@@ -2947,7 +2950,10 @@
         "primary": "#DD0000",
         "crest": "https://prashan7h.github.io/football/assets/crests/nottingham-forest.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-02-chelsea-crystal-palace",
@@ -2955,7 +2961,7 @@
       "kickoff_utc": "2026-12-02T19:30:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "chelsea",
         "name": "Chelsea",
@@ -2968,7 +2974,10 @@
         "primary": "#1B458F",
         "crest": "https://prashan7h.github.io/football/assets/crests/crystal-palace.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-02-manchester-city-leeds",
@@ -2976,7 +2985,7 @@
       "kickoff_utc": "2026-12-02T19:30:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "manchester-city",
         "name": "Manchester City",
@@ -2989,7 +2998,10 @@
         "primary": "#FFCD00",
         "crest": "https://prashan7h.github.io/football/assets/crests/leeds.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-02-aston-villa-everton",
@@ -2997,7 +3009,7 @@
       "kickoff_utc": "2026-12-02T20:15:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "aston-villa",
         "name": "Aston Villa",
@@ -3010,7 +3022,10 @@
         "primary": "#003399",
         "crest": "https://prashan7h.github.io/football/assets/crests/everton.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-02-brentford-arsenal",
@@ -3018,7 +3033,7 @@
       "kickoff_utc": "2026-12-02T20:15:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "brentford",
         "name": "Brentford",
@@ -3031,7 +3046,10 @@
         "primary": "#EF0107",
         "crest": "https://prashan7h.github.io/football/assets/crests/arsenal.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-02-newcastle-manchester-united",
@@ -3039,7 +3057,7 @@
       "kickoff_utc": "2026-12-02T20:15:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "newcastle",
         "name": "Newcastle",
@@ -3052,7 +3070,10 @@
         "primary": "#DA291C",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-united.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-02-bournemouth-brighton",
@@ -3060,7 +3081,7 @@
       "kickoff_utc": "2026-12-02T20:15:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "bournemouth",
         "name": "Bournemouth",
@@ -3073,7 +3094,10 @@
         "primary": "#0057B8",
         "crest": "https://prashan7h.github.io/football/assets/crests/brighton.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-03-tottenham-fulham",

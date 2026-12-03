@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-02T20:15:00Z",
     "matchday": 13,
     "venue": null,
-    "status": "scheduled",
+    "status": "finished",
     "home": {
       "slug": "bournemouth",
       "name": "Bournemouth",
@@ -18,7 +18,10 @@
       "primary": "#0057B8",
       "crest": "https://prashan7h.github.io/football/assets/crests/brighton.png"
     },
-    "score": null
+    "score": {
+      "home": 0,
+      "away": 0
+    }
   },
   "preview": null,
   "review": null
