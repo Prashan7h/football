@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "current_matchday": 13,
-  "updated_at": "2026-12-03T02:45:00Z",
+  "current_matchday": 14,
+  "updated_at": "2026-12-04T03:39:04Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3105,7 +3105,7 @@
       "kickoff_utc": "2026-12-03T20:00:00Z",
       "matchday": 13,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "tottenham",
         "name": "Tottenham",
@@ -3118,7 +3118,10 @@
         "primary": "#000000",
         "crest": "https://prashan7h.github.io/football/assets/crests/fulham.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-05-chelsea-liverpool",
