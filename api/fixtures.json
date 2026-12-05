@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 14,
-  "updated_at": "2026-12-04T03:39:04Z",
+  "updated_at": "2026-12-05T15:12:36Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3129,7 +3129,7 @@
       "kickoff_utc": "2026-12-05T12:30:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "chelsea",
         "name": "Chelsea",
@@ -3142,7 +3142,10 @@
         "primary": "#C8102E",
         "crest": "https://prashan7h.github.io/football/assets/crests/liverpool.png"
       },
-      "score": null
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-05-manchester-united-coventry-city",
@@ -3150,7 +3153,7 @@
       "kickoff_utc": "2026-12-05T15:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "manchester-united",
         "name": "Manchester United",
@@ -3163,7 +3166,10 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/coventry-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-05-leeds-ipswich",
@@ -3171,7 +3177,7 @@
       "kickoff_utc": "2026-12-05T15:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "leeds",
         "name": "Leeds",
@@ -3184,7 +3190,10 @@
         "primary": "#3764A8",
         "crest": "https://prashan7h.github.io/football/assets/crests/ipswich.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-05-bournemouth-hull-city",
@@ -3192,7 +3201,7 @@
       "kickoff_utc": "2026-12-05T15:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "bournemouth",
         "name": "Bournemouth",
@@ -3205,7 +3214,10 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/hull-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-05-aston-villa-crystal-palace",
@@ -3213,7 +3225,7 @@
       "kickoff_utc": "2026-12-05T15:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "aston-villa",
         "name": "Aston Villa",
@@ -3226,7 +3238,10 @@
         "primary": "#1B458F",
         "crest": "https://prashan7h.github.io/football/assets/crests/crystal-palace.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-05-nottingham-forest-brighton",
