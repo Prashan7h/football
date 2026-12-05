@@ -2,10 +2,10 @@
   "meta": {
     "id": "2026-12-05-manchester-united-coventry-city",
     "external_id": 560673,
-    "kickoff_utc": "2026-12-05T15:00:00Z",
+    "kickoff_utc": "2026-12-05T16:35:00Z",
     "matchday": 14,
     "venue": null,
-    "status": "live",
+    "status": "finished",
     "home": {
       "slug": "manchester-united",
       "name": "Manchester United",
@@ -19,8 +19,8 @@
       "crest": "https://prashan7h.github.io/football/assets/crests/coventry-city.png"
     },
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 3,
+      "away": 1
     }
   },
   "preview": null,

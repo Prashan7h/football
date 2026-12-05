@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-05T15:00:00Z",
     "matchday": 14,
     "venue": null,
-    "status": "live",
+    "status": "finished",
     "home": {
       "slug": "bournemouth",
       "name": "Bournemouth",
@@ -20,7 +20,7 @@
     },
     "score": {
       "home": 0,
-      "away": 0
+      "away": 2
     }
   },
   "preview": null,
