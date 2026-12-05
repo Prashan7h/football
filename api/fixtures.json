@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 14,
-  "updated_at": "2026-12-05T19:01:22Z",
+  "updated_at": "2026-12-05T20:44:01Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3249,7 +3249,7 @@
       "kickoff_utc": "2026-12-05T17:30:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "nottingham-forest",
         "name": "Nottingham Forest",
@@ -3273,7 +3273,7 @@
       "kickoff_utc": "2026-12-05T20:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "brentford",
         "name": "Brentford",
@@ -3286,7 +3286,10 @@
         "primary": "#6CABDD",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-06-newcastle-sunderland",
