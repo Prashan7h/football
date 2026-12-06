@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 14,
-  "updated_at": "2026-12-06T15:14:12Z",
+  "updated_at": "2026-12-06T18:20:07Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3297,7 +3297,7 @@
       "kickoff_utc": "2026-12-06T14:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "newcastle",
         "name": "Newcastle",
@@ -3321,7 +3321,7 @@
       "kickoff_utc": "2026-12-06T14:00:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "everton",
         "name": "Everton",
@@ -3335,8 +3335,8 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/fulham.png"
       },
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -3345,7 +3345,7 @@
       "kickoff_utc": "2026-12-06T16:30:00Z",
       "matchday": 14,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "tottenham",
         "name": "Tottenham",
@@ -3358,7 +3358,10 @@
         "primary": "#EF0107",
         "crest": "https://prashan7h.github.io/football/assets/crests/arsenal.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-12-ipswich-newcastle",
