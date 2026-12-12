@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 15,
-  "updated_at": "2026-12-09T18:07:33Z",
+  "updated_at": "2026-12-12T21:32:50Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3369,7 +3369,7 @@
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "ipswich",
         "name": "Ipswich",
@@ -3382,7 +3382,10 @@
         "primary": "#241F20",
         "crest": "https://prashan7h.github.io/football/assets/crests/newcastle.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "id": "2026-12-12-liverpool-leeds",
@@ -3390,7 +3393,7 @@
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "liverpool",
         "name": "Liverpool",
@@ -3403,7 +3406,10 @@
         "primary": "#FFCD00",
         "crest": "https://prashan7h.github.io/football/assets/crests/leeds.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-12-fulham-brentford",
@@ -3411,7 +3417,7 @@
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "fulham",
         "name": "Fulham",
@@ -3424,7 +3430,10 @@
         "primary": "#E30613",
         "crest": "https://prashan7h.github.io/football/assets/crests/brentford.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "id": "2026-12-12-manchester-city-chelsea",
@@ -3432,7 +3441,7 @@
       "kickoff_utc": "2026-12-12T17:30:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "manchester-city",
         "name": "Manchester City",
@@ -3445,7 +3454,10 @@
         "primary": "#034694",
         "crest": "https://prashan7h.github.io/football/assets/crests/chelsea.png"
       },
-      "score": null
+      "score": {
+        "home": 3,
+        "away": 3
+      }
     },
     {
       "id": "2026-12-13-sunderland-nottingham-forest",
