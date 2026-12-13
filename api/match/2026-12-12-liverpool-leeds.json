@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-12T15:00:00Z",
     "matchday": 15,
     "venue": null,
-    "status": "finished",
+    "status": "scheduled",
     "home": {
       "slug": "liverpool",
       "name": "Liverpool",
@@ -18,10 +18,7 @@
       "primary": "#FFCD00",
       "crest": "https://prashan7h.github.io/football/assets/crests/leeds.png"
     },
-    "score": {
-      "home": 0,
-      "away": 0
-    }
+    "score": null
   },
   "preview": null,
   "review": null
