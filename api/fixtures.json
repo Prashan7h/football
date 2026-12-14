@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 15,
-  "updated_at": "2026-12-13T20:53:56Z",
+  "updated_at": "2026-12-14T02:01:45Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3465,7 +3465,7 @@
       "kickoff_utc": "2026-12-13T14:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "sunderland",
         "name": "Sunderland",
@@ -3478,7 +3478,10 @@
         "primary": "#DD0000",
         "crest": "https://prashan7h.github.io/football/assets/crests/nottingham-forest.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "id": "2026-12-13-brighton-everton",
@@ -3486,7 +3489,7 @@
       "kickoff_utc": "2026-12-13T14:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "brighton",
         "name": "Brighton",
@@ -3499,7 +3502,10 @@
         "primary": "#003399",
         "crest": "https://prashan7h.github.io/football/assets/crests/everton.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-13-arsenal-bournemouth",
@@ -3507,7 +3513,7 @@
       "kickoff_utc": "2026-12-13T14:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "arsenal",
         "name": "Arsenal",
@@ -3520,7 +3526,10 @@
         "primary": "#DA291C",
         "crest": "https://prashan7h.github.io/football/assets/crests/bournemouth.png"
       },
-      "score": null
+      "score": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-13-coventry-city-aston-villa",
@@ -3528,7 +3537,7 @@
       "kickoff_utc": "2026-12-13T16:30:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "coventry-city",
         "name": "Unknown",
@@ -3541,7 +3550,10 @@
         "primary": "#670E36",
         "crest": "https://prashan7h.github.io/football/assets/crests/aston-villa.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 6
+      }
     },
     {
       "id": "2026-12-13-crystal-palace-manchester-united",
@@ -3549,7 +3561,7 @@
       "kickoff_utc": "2026-12-13T19:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "crystal-palace",
         "name": "Crystal Palace",
@@ -3562,7 +3574,10 @@
         "primary": "#DA291C",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-united.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-14-hull-city-tottenham",
