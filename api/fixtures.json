@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 15,
-  "updated_at": "2026-12-14T02:01:45Z",
+  "updated_at": "2026-12-15T00:31:36Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3585,7 +3585,7 @@
       "kickoff_utc": "2026-12-14T20:00:00Z",
       "matchday": 15,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "hull-city",
         "name": "Unknown",
@@ -3598,7 +3598,10 @@
         "primary": "#132257",
         "crest": "https://prashan7h.github.io/football/assets/crests/tottenham.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-19-brentford-newcastle",
