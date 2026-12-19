@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 16,
-  "updated_at": "2026-12-17T10:38:53Z",
+  "updated_at": "2026-12-19T15:39:58Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3609,7 +3609,7 @@
       "kickoff_utc": "2026-12-19T12:30:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "brentford",
         "name": "Brentford",
@@ -3622,7 +3622,10 @@
         "primary": "#241F20",
         "crest": "https://prashan7h.github.io/football/assets/crests/newcastle.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 4
+      }
     },
     {
       "id": "2026-12-19-leeds-fulham",
@@ -3630,7 +3633,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "leeds",
         "name": "Leeds",
@@ -3643,7 +3646,10 @@
         "primary": "#000000",
         "crest": "https://prashan7h.github.io/football/assets/crests/fulham.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-19-manchester-city-hull-city",
@@ -3651,7 +3657,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "manchester-city",
         "name": "Manchester City",
@@ -3664,7 +3670,10 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/hull-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-19-bournemouth-coventry-city",
@@ -3672,7 +3681,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "bournemouth",
         "name": "Bournemouth",
@@ -3685,7 +3694,10 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/coventry-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-19-liverpool-tottenham",
