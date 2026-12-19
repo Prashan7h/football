@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-19T15:00:00Z",
     "matchday": 16,
     "venue": null,
-    "status": "live",
+    "status": "finished",
     "home": {
       "slug": "leeds",
       "name": "Leeds",
@@ -19,7 +19,7 @@
       "crest": "https://prashan7h.github.io/football/assets/crests/fulham.png"
     },
     "score": {
-      "home": 0,
+      "home": 3,
       "away": 0
     }
   },
