@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 16,
-  "updated_at": "2026-12-19T19:17:50Z",
+  "updated_at": "2026-12-19T22:23:43Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3705,7 +3705,7 @@
       "kickoff_utc": "2026-12-19T17:30:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "liverpool",
         "name": "Liverpool",
