@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 16,
-  "updated_at": "2026-12-20T12:55:58Z",
+  "updated_at": "2026-12-20T15:55:52Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3729,7 +3729,7 @@
       "kickoff_utc": "2026-12-20T14:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "brighton",
         "name": "Brighton",
@@ -3742,7 +3742,10 @@
         "primary": "#3764A8",
         "crest": "https://prashan7h.github.io/football/assets/crests/ipswich.png"
       },
-      "score": null
+      "score": {
+        "home": 4,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-20-nottingham-forest-everton",
@@ -3750,7 +3753,7 @@
       "kickoff_utc": "2026-12-20T14:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "nottingham-forest",
         "name": "Nottingham Forest",
@@ -3763,7 +3766,10 @@
         "primary": "#003399",
         "crest": "https://prashan7h.github.io/football/assets/crests/everton.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-20-sunderland-crystal-palace",
@@ -3771,7 +3777,7 @@
       "kickoff_utc": "2026-12-20T14:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "sunderland",
         "name": "Sunderland",
@@ -3784,7 +3790,10 @@
         "primary": "#1B458F",
         "crest": "https://prashan7h.github.io/football/assets/crests/crystal-palace.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "id": "2026-12-20-arsenal-manchester-united",
