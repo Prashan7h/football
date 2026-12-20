@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-19T15:00:00Z",
     "matchday": 16,
     "venue": null,
-    "status": "finished",
+    "status": "scheduled",
     "home": {
       "slug": "manchester-city",
       "name": "Manchester City",
@@ -18,10 +18,7 @@
       "primary": "#5A6470",
       "crest": "https://prashan7h.github.io/football/assets/crests/hull-city.png"
     },
-    "score": {
-      "home": 2,
-      "away": 1
-    }
+    "score": null
   },
   "preview": null,
   "review": null
