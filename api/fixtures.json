@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 16,
-  "updated_at": "2026-12-20T15:55:52Z",
+  "updated_at": "2026-12-20T17:32:44Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3729,7 +3729,7 @@
       "kickoff_utc": "2026-12-20T14:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "brighton",
         "name": "Brighton",
@@ -3753,7 +3753,7 @@
       "kickoff_utc": "2026-12-20T14:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "nottingham-forest",
         "name": "Nottingham Forest",
@@ -3777,7 +3777,7 @@
       "kickoff_utc": "2026-12-20T14:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "sunderland",
         "name": "Sunderland",
@@ -3791,7 +3791,7 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/crystal-palace.png"
       },
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 2
       }
     },
@@ -3801,7 +3801,7 @@
       "kickoff_utc": "2026-12-20T16:30:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "arsenal",
         "name": "Arsenal",
@@ -3814,7 +3814,10 @@
         "primary": "#DA291C",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-united.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-21-chelsea-aston-villa",
