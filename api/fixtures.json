@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 16,
-  "updated_at": "2026-12-21T20:22:47Z",
+  "updated_at": "2026-12-21T23:57:40Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3825,7 +3825,7 @@
       "kickoff_utc": "2026-12-21T20:00:00Z",
       "matchday": 16,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "chelsea",
         "name": "Chelsea",
@@ -3840,7 +3840,7 @@
       },
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       }
     },
     {
