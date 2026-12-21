@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-21T20:00:00Z",
     "matchday": 16,
     "venue": null,
-    "status": "scheduled",
+    "status": "live",
     "home": {
       "slug": "chelsea",
       "name": "Chelsea",
@@ -18,7 +18,10 @@
       "primary": "#670E36",
       "crest": "https://prashan7h.github.io/football/assets/crests/aston-villa.png"
     },
-    "score": null
+    "score": {
+      "home": 0,
+      "away": 1
+    }
   },
   "preview": null,
   "review": null
