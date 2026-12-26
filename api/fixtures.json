@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 17,
-  "updated_at": "2026-12-26T20:29:50Z",
+  "updated_at": "2026-12-26T22:09:52Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -3993,7 +3993,7 @@
       "kickoff_utc": "2026-12-26T20:00:00Z",
       "matchday": 17,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "newcastle",
         "name": "Newcastle",
@@ -4007,8 +4007,8 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-city.png"
       },
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 2
       }
     },
     {
