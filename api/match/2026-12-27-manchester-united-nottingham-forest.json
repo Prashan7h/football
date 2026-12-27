@@ -5,7 +5,7 @@
     "kickoff_utc": "2026-12-27T16:30:00Z",
     "matchday": 17,
     "venue": null,
-    "status": "live",
+    "status": "finished",
     "home": {
       "slug": "manchester-united",
       "name": "Manchester United",
@@ -19,7 +19,7 @@
       "crest": "https://prashan7h.github.io/football/assets/crests/nottingham-forest.png"
     },
     "score": {
-      "home": 0,
+      "home": 2,
       "away": 0
     }
   },
