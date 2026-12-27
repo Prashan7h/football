@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 17,
-  "updated_at": "2026-12-26T22:09:52Z",
+  "updated_at": "2026-12-27T14:54:56Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4017,7 +4017,7 @@
       "kickoff_utc": "2026-12-27T14:00:00Z",
       "matchday": 17,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "coventry-city",
         "name": "Unknown",
@@ -4030,7 +4030,10 @@
         "primary": "#034694",
         "crest": "https://prashan7h.github.io/football/assets/crests/chelsea.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-27-manchester-united-nottingham-forest",
