@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 17,
-  "updated_at": "2026-12-27T19:15:48Z",
+  "updated_at": "2026-12-27T21:27:48Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4065,7 +4065,7 @@
       "kickoff_utc": "2026-12-27T19:00:00Z",
       "matchday": 17,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "crystal-palace",
         "name": "Crystal Palace",
@@ -4079,8 +4079,8 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/arsenal.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       }
     },
     {
