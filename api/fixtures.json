@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 17,
-  "updated_at": "2026-12-28T01:29:17Z",
+  "updated_at": "2026-12-28T02:59:44Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4017,7 +4017,7 @@
       "kickoff_utc": "2026-12-27T14:00:00Z",
       "matchday": 17,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "coventry-city",
         "name": "Unknown",
@@ -4030,7 +4030,10 @@
         "primary": "#034694",
         "crest": "https://prashan7h.github.io/football/assets/crests/chelsea.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "id": "2026-12-27-manchester-united-nottingham-forest",
@@ -4038,7 +4041,7 @@
       "kickoff_utc": "2026-12-27T16:30:00Z",
       "matchday": 17,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "manchester-united",
         "name": "Manchester United",
@@ -4051,7 +4054,10 @@
         "primary": "#DD0000",
         "crest": "https://prashan7h.github.io/football/assets/crests/nottingham-forest.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-27-crystal-palace-arsenal",
@@ -4059,7 +4065,7 @@
       "kickoff_utc": "2026-12-27T19:00:00Z",
       "matchday": 17,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "crystal-palace",
         "name": "Crystal Palace",
@@ -4072,7 +4078,10 @@
         "primary": "#EF0107",
         "crest": "https://prashan7h.github.io/football/assets/crests/arsenal.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-29-hull-city-leeds",
