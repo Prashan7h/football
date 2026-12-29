@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 18,
-  "updated_at": "2026-12-28T10:53:07Z",
+  "updated_at": "2026-12-29T22:58:40Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4089,7 +4089,7 @@
       "kickoff_utc": "2026-12-29T19:30:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "hull-city",
         "name": "Unknown",
@@ -4102,7 +4102,10 @@
         "primary": "#FFCD00",
         "crest": "https://prashan7h.github.io/football/assets/crests/leeds.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 5
+      }
     },
     {
       "id": "2026-12-29-tottenham-brighton",
@@ -4110,7 +4113,7 @@
       "kickoff_utc": "2026-12-29T19:30:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "tottenham",
         "name": "Tottenham",
@@ -4123,7 +4126,10 @@
         "primary": "#0057B8",
         "crest": "https://prashan7h.github.io/football/assets/crests/brighton.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "2026-12-29-everton-manchester-city",
@@ -4131,7 +4137,7 @@
       "kickoff_utc": "2026-12-29T20:15:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "everton",
         "name": "Everton",
@@ -4144,7 +4150,10 @@
         "primary": "#6CABDD",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2026-12-30-fulham-arsenal",
