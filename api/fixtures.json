@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 18,
-  "updated_at": "2026-12-30T21:29:46Z",
+  "updated_at": "2026-12-30T23:10:25Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4185,7 +4185,7 @@
       "kickoff_utc": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "coventry-city",
         "name": "Unknown",
@@ -4209,7 +4209,7 @@
       "kickoff_utc": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "newcastle",
         "name": "Newcastle",
@@ -4257,7 +4257,7 @@
       "kickoff_utc": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "crystal-palace",
         "name": "Crystal Palace",
@@ -4272,7 +4272,7 @@
       },
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       }
     },
     {
@@ -4281,7 +4281,7 @@
       "kickoff_utc": "2026-12-30T20:15:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "aston-villa",
         "name": "Aston Villa",
@@ -4296,7 +4296,7 @@
       },
       "score": {
         "home": 2,
-        "away": 1
+        "away": 5
       }
     },
     {
@@ -4305,7 +4305,7 @@
       "kickoff_utc": "2026-12-30T20:15:00Z",
       "matchday": 18,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "ipswich",
         "name": "Ipswich",
@@ -4320,7 +4320,7 @@
       },
       "score": {
         "home": 0,
-        "away": 2
+        "away": 4
       }
     },
     {
