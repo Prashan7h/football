@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 19,
-  "updated_at": "2027-01-02T13:00:12Z",
+  "updated_at": "2027-01-02T17:12:53Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4353,7 +4353,7 @@
       "kickoff_utc": "2027-01-02T12:30:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "live",
+      "status": "finished",
       "home": {
         "slug": "brighton",
         "name": "Brighton",
@@ -4367,8 +4367,8 @@
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-united.png"
       },
       "score": {
-        "home": 1,
-        "away": 0
+        "home": 4,
+        "away": 2
       }
     },
     {
@@ -4377,7 +4377,7 @@
       "kickoff_utc": "2027-01-02T15:00:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "brentford",
         "name": "Brentford",
@@ -4390,7 +4390,10 @@
         "primary": "#1B458F",
         "crest": "https://prashan7h.github.io/football/assets/crests/crystal-palace.png"
       },
-      "score": null
+      "score": {
+        "home": 4,
+        "away": 4
+      }
     },
     {
       "id": "2027-01-02-arsenal-ipswich",
@@ -4398,7 +4401,7 @@
       "kickoff_utc": "2027-01-02T15:00:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "arsenal",
         "name": "Arsenal",
@@ -4411,7 +4414,10 @@
         "primary": "#3764A8",
         "crest": "https://prashan7h.github.io/football/assets/crests/ipswich.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": "2027-01-02-sunderland-hull-city",
@@ -4419,7 +4425,7 @@
       "kickoff_utc": "2027-01-02T15:00:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "sunderland",
         "name": "Sunderland",
@@ -4432,7 +4438,10 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/hull-city.png"
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": "2027-01-02-liverpool-coventry-city",
@@ -4440,7 +4449,7 @@
       "kickoff_utc": "2027-01-02T15:00:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "liverpool",
         "name": "Liverpool",
@@ -4453,7 +4462,10 @@
         "primary": "#5A6470",
         "crest": "https://prashan7h.github.io/football/assets/crests/coventry-city.png"
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "2027-01-02-nottingham-forest-fulham",
@@ -4461,7 +4473,7 @@
       "kickoff_utc": "2027-01-02T15:00:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "nottingham-forest",
         "name": "Nottingham Forest",
@@ -4474,7 +4486,10 @@
         "primary": "#000000",
         "crest": "https://prashan7h.github.io/football/assets/crests/fulham.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "2027-01-02-bournemouth-aston-villa",

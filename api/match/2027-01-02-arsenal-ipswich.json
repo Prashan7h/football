@@ -5,7 +5,7 @@
     "kickoff_utc": "2027-01-02T15:00:00Z",
     "matchday": 19,
     "venue": null,
-    "status": "scheduled",
+    "status": "finished",
     "home": {
       "slug": "arsenal",
       "name": "Arsenal",
@@ -18,7 +18,10 @@
       "primary": "#3764A8",
       "crest": "https://prashan7h.github.io/football/assets/crests/ipswich.png"
     },
-    "score": null
+    "score": {
+      "home": 2,
+      "away": 0
+    }
   },
   "preview": null,
   "review": null

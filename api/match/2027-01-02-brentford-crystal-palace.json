@@ -5,7 +5,7 @@
     "kickoff_utc": "2027-01-02T15:00:00Z",
     "matchday": 19,
     "venue": null,
-    "status": "scheduled",
+    "status": "finished",
     "home": {
       "slug": "brentford",
       "name": "Brentford",
@@ -18,7 +18,10 @@
       "primary": "#1B458F",
       "crest": "https://prashan7h.github.io/football/assets/crests/crystal-palace.png"
     },
-    "score": null
+    "score": {
+      "home": 4,
+      "away": 4
+    }
   },
   "preview": null,
   "review": null
