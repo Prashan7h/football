@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 19,
-  "updated_at": "2027-01-01T02:56:46Z",
+  "updated_at": "2027-01-02T03:51:13Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4329,7 +4329,7 @@
       "kickoff_utc": "2027-01-01T20:00:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "slug": "leeds",
         "name": "Leeds",
@@ -4342,7 +4342,10 @@
         "primary": "#003399",
         "crest": "https://prashan7h.github.io/football/assets/crests/everton.png"
       },
-      "score": null
+      "score": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "id": "2027-01-02-brighton-manchester-united",
