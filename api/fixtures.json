@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "current_matchday": 19,
-  "updated_at": "2027-01-02T03:51:13Z",
+  "updated_at": "2027-01-02T13:00:12Z",
   "matches": [
     {
       "id": "2026-08-21-arsenal-coventry-city",
@@ -4353,7 +4353,7 @@
       "kickoff_utc": "2027-01-02T12:30:00Z",
       "matchday": 19,
       "venue": null,
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "slug": "brighton",
         "name": "Brighton",
@@ -4366,7 +4366,10 @@
         "primary": "#DA291C",
         "crest": "https://prashan7h.github.io/football/assets/crests/manchester-united.png"
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "2027-01-02-brentford-crystal-palace",
